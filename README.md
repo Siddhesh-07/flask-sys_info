@@ -29,17 +29,17 @@ docker build -t flask-sysinfo .
 
 ### Run the container
 ```bash
-docker run -p 5000:5000 flask-sysinfo
+docker run -p 80:80 flask-sysinfo
 ```
 
 ### Run with a custom env var (watch it appear in the dashboard)
 ```bash
-docker run -p 5000:5000 -e MY_NAME=Siddhesh -e ENV=production flask-sysinfo
+docker run -p 80:80 -e MY_NAME=Siddhesh -e ENV=production flask-sysinfo
 ```
 
 ### Run detached (background)
 ```bash
-docker run -d -p 5000:5000 --name sysinfo flask-sysinfo
+docker run -d -p 80:80 --name sysinfo flask-sysinfo
 ```
 
 ### Check logs
