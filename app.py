@@ -77,7 +77,7 @@ def get_system_info():
         "timestamp": datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC"),
     }
 
-
+# Different routes
 @app.route("/")
 def dashboard():
     return render_template("index.html")
